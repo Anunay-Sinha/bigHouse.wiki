@@ -3,15 +3,30 @@
 This project is for experiments and keep track of them
 * Spring
   * Spring Boot
+    * Security
+      * CORS
     * JPA
        * Mysql
          * Transactions
        * Mongo
          * Transactions
-
+       * Redis
+       * Elastic Search
+    * Kafka
+    * AMQP
+    * Factories
     * Embedded Tomcat
        * Access Logs
 * Prometheus and Graphana  
+* Dockers
+* Mongo
+* Redis
+* Elastic Search
+* Cassandra
+* OAuth and OpenID Connect
+
+
+
 
 
 
