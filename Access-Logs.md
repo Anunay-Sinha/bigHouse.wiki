@@ -2,11 +2,13 @@
 
 Adding access logs for embedded tomcat
 
- `server.tomcat.accesslog.enabled=true    `
-
- `server.tomcat.accesslog.directory=/path/to/access/logs`
-
- `server.tomcat.accesslog.pattern=%r,%D`
+``` 
+  server.tomcat.accesslog.enabled=true 
+  server.tomcat.accesslog.directory=/path/to/access/logs 
+  server.tomcat.accesslog.pattern=%A %t %m %U %q %H %s %D %{X-Correlation-Id}o %q
+  server.tomcat.accesslog.max-days=2
+```
+%{headerKey}o suggest picking up header key from outbound request
 
 * %a - Remote IP address
 * %A - Local IP address
