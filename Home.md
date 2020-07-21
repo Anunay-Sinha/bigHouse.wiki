@@ -6,7 +6,7 @@ This project is for experiments and keep track of them
     * [Corelation id](https://github.com/Anunay-Sinha/bigHouse/wiki/Corelation-Id)
     * Security
       * CORS
-    * [JPA] (https://github.com/Anunay-Sinha/bigHouse/wiki/JPA)
+    * [JPA](https://github.com/Anunay-Sinha/bigHouse/wiki/JPA)
        * Mysql
          * Transactions
        * Mongo
